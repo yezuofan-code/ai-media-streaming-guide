@@ -11,6 +11,12 @@
 
 | 文章 | 分类 |
 |---|---|
+| [2026 黑五 AI 会员实况：Gemini 年付能刷到六折，ChatGPT 和 Claude 一分没降](articles/hot/black-friday-ai-membership.md) | AI 热点 |
+| [2026《波西·杰克逊》第三季追更攻略：两集一放四周完结，4K 门槛与 Disney+ 车位比价](articles/streaming/percy-jackson-season-3.md) | 流媒体 |
+| [2026《谎言》追剧攻略：播到第 8 集，Disney+ 补课节奏、4K 门槛与车位怎么配](articles/streaming/the-perfect-lie.md) | 流媒体 |
+| [2026《狩猎之妻》第二季追剧攻略：8 集一次放全，4K 车位与原生节点怎么配](articles/streaming/the-hunting-wives-season-2.md) | 流媒体 |
+| [2026《愚者之夜》追剧攻略：12 集一次放全，5 小时刷完的流量账与 4K 车位](articles/streaming/fool-night.md) | 流媒体 |
+| [2026《百日谎言》追剧攻略：剩两集收官，补课节奏、4K 流量与 Netflix 车位怎么配](articles/streaming/bairi-lies.md) | 流媒体 |
 | [2026 ChatGPT Space 下放 Plus：免费号打不开别人分享的页面，Plus 该怎么开](articles/hot/chatgpt-space.md) | AI 热点 |
 | [2026 Gemini 电脑操控上线：Mac 版替你点鼠标，三档订阅与国内开通路线](articles/hot/gemini-computer-use-mac.md) | AI 热点 |
 | [2026《罪蓝之路》4K 追剧攻略：8 集一次放全，流量预算、韩日双区解锁与 Netflix 车位比价](articles/streaming/the-blue-road.md) | 流媒体 |
