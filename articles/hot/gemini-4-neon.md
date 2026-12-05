@@ -27,7 +27,7 @@ Google 11 月 18 日发布 Neon，11 月 23 日改过一版稿。官方定位写
 | 代码类（AA Coding Agent Index） | 第 1，58.6 |
 | Terminal-Bench 4.1 | 65.2% |
 | API 价格 | 输入 3 美元 / 百万 token，缓存命中 0.15 美元，输出 15 美元 |
-| 上下文窗口 | 100 万 token |
+| 上下文窗口 | 100 万 token（输入与输出共用） |
 | 思考档位 | 四档可调，xhigh 最深 |
 
 61 分排第 3，前两名是更大、更慢的模型。Google 自己在稿里就承认这一点，说它落在「larger, slower models」后面。这句是取舍：Neon 换的是速度和单价，不是绝对天花板。
@@ -42,7 +42,7 @@ Google 11 月 18 日发布 Neon，11 月 23 日改过一版稿。官方定位写
 
 这些都是使用侧信号，不是评测结论。它们只说明一件事：Neon 的卖点不在榜首，在「够用又便宜」。
 
-## 谁能选到 Neon：五个入口一张表
+## 谁能选到 Neon：六个落点一张表
 
 把落点按人群排一遍，比看发布稿快。
 
@@ -51,7 +51,7 @@ Google 11 月 18 日发布 Neon，11 月 23 日改过一版稿。官方定位写
 | Gemini 应用（网页与手机） | 能 | AI Pro 或 AI Ultra |
 | Google 搜索 AI Mode | 能，12 月 4 日起 | AI Pro 或 AI Ultra，搜索框「+」里选 |
 | Antigravity | 能 | 付费的 AI Pro 或 Ultra |
-| AI Studio 与 Gemini API | 能 | 按 token 付费，免费层有限速 |
+| AI Studio 与 Gemini API | 能 | 按 token 付费；免费层没有 Neon |
 | Gemini 应用里的 AI Plus | 不能 | 官网给这档写的模型是 Gemini 4 Hydrogen |
 | 免费 Google 账号 | 不能 | 只有默认路由，没有手动选择权 |
 
@@ -111,7 +111,7 @@ Neon 的 API 价是输入 3 美元、输出 15 美元每百万 token。一份 20
 
 [一枝红杏](https://haiwanlink.com/16?site=12hao)是年付锁价那类，Trojan Lite 年付 99 元、每月 100G、限 5 台设备，1000 Mbps，全球多线路可选；设备多、要一步到位就看 Trojan Pro，年付 499 元、每月 500G、不限设备数。搜索和对话的流量很低，100G 一个月很难吃满。
 
-出口质量敏感的人看 [SS-ID](https://haiwanlink.com/19?site=12hao)，IEPL 专线加速，100G 月付 20 元起。套餐页里「新疆优化」那档明确写了 Netflix、Disney、ChatGPT、TikTok 等平台的解锁保证，普通档没这句，买前问清楚。专线出口的抖动通常比普通中转小，先买一个月验证再谈年付。
+出口质量敏感的人看 [SS-ID](https://haiwanlink.com/19?site=12hao)，IEPL 专线加速，100G 月付 20 元起。套餐页里「新疆优化」两档明确写了 Netflix、Disney、ChatGPT、TikTok 等平台的解锁保证，但这两档本来就是给新疆和阻断严重地区准备的；普通档没这句，别的地方买普通档就行，想要这句承诺的先问清楚。专线出口的抖动通常比普通中转小，先买一个月验证再谈年付。
 
 只想花一杯奶茶钱先确认能不能连上的，[瑶瑶领先](https://haiwanlink.com/18?site=12hao) 月付 9.9 元给 384G、3 台设备，全线路的实时在用人数是公开的，挑人少的线固定挂着。
 
@@ -141,7 +141,7 @@ Neon 的 API 价是输入 3 美元、输出 15 美元每百万 token。一份 20
 - **默认模型还是 Hydrogen。** 搜索里不点那个「+」，AI Mode 用的不是 Neon。每次想用它都得手动选一次。
 - **看不到「+」先别怀疑账号。** 地区没铺到、出口不干净，按钮就是不出现，页面也不会报错。
 - **缓存 5% 计价，不是打 95 折。** 官方写的是缓存命中按 0.15 美元计价，等于原价的 5%。中文「95 折」是便宜 5%，正好说反。
-- **100 万上下文是输入窗口。** 输出有单独上限，长报告要分段落让它写，别指望一口气吐十万字。
+- **100 万是输入加输出共用的额度。** 单次同步输出默认只给 64K，要长输出得让它走长解码（续写或后台跑），不是一开口就吐满 100 万。
 - **Ultra 不是一档。** 99.99 美元是 5x，199.99 美元是 20x。按「Ultra 就 99.99」下单的人，买到的不是顶配。
 - **代充商品名不等于官方档位。** 银河那个 49 元的商品写「GeminiPro」，条款只保 Gemini Pro 会员这一项。含不含 Neon，问清楚再付。
 - **中转额度码不是官方 API key。** 19.5 元那个只能 CLI 调用，换不来应用里的模型下拉。
@@ -151,7 +151,7 @@ Neon 的 API 价是输入 3 美元、输出 15 美元每百万 token。一份 20
 
 ### Gemini 4 Neon 免费能用吗？
 
-不能。官方三处名单都只写到 AI Pro 和 AI Ultra：Gemini 应用里 Pro 与 Ultra 有 Neon，Antigravity 里要付费的 Pro 或 Ultra，搜索 AI Mode 从 12 月 4 日起对 Pro 与 Ultra 开放。免费号的模型下拉里没有它，AI Plus 也没有。想零成本体验，只能走 API 的免费层，那个有限速。
+不能。官方三处名单都只写到 AI Pro 和 AI Ultra：Gemini 应用里 Pro 与 Ultra 有 Neon，Antigravity 里要付费的 Pro 或 Ultra，搜索 AI Mode 从 12 月 4 日起对 Pro 与 Ultra 开放。免费号的模型下拉里没有它，AI Plus 也没有。API 的免费档同样没有 Neon——官方定价页对免费层直接写「Not available」，免费额度只覆盖 Hydrogen。想真用上，只有订阅 Pro/Ultra 或按量付费两条路。
 
 ### AI Plus 和 Pro 差在哪，为什么差 15 美元？
 
@@ -181,4 +181,4 @@ Neon 的 API 价是输入 3 美元、输出 15 美元每百万 token。一份 20
 
 站内可以接着看：[Gemini 4 Hydrogen 那篇](https://ai.fanqiangdao.com/hot/gemini-4-hydrogen/)讲了三档在模型选择权上的差别，是理解这一档分工的前置；[Gemini 4 Live](https://ai.fanqiangdao.com/hot/gemini-4-live/)是同一套「先给免费侧、再给订阅侧」的路子，只是那次门槛落在 AI Pro；[Gemini Notebook](https://ai.fanqiangdao.com/hot/gemini-notebook/)讲额度怎么算；[Gemini 订阅教程](https://ai.fanqiangdao.com/solutions/gemini-advanced/)从零讲开号与付款；[机场推荐聚合页](https://ai.fanqiangdao.com/proxy/)按线路类型和预算排好了。
 
-我一般按「网络先通、账号后买、功能最后验」这个顺序走，中间哪一环不通就停在那一步，不往下加钱。模型再强，也是在你点得到它的前提下才算数。
+我劝你按「网络先通、账号后买、功能最后验」这个顺序来，中间哪一环不通就停在那一步，不往下加钱。模型再强，也是在你点得到它的前提下才算数。
