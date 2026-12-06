@@ -37,6 +37,13 @@
 | [Netflix 合租与 4K 解锁方案](articles/solutions/netflix.md) | 流媒体 |
 | [Disney+ + Spotify 捆绑套餐指南](articles/solutions/disney-spotify.md) | 流媒体 |
 | [YouTube Premium 订阅指南](articles/solutions/youtube-premium.md) | 流媒体 |
+| [2026 年 12 月 ChatGPT 与 Codex 共享额度：Plus 够不够用，Pro 三档怎么选](articles/hot/chatgpt-shared-quota.md) | AI 热点 |
+| [2026 年 Gemini 4 Neon 进了搜索框：只有 AI Pro 与 Ultra 能选，AI Plus 点不到](articles/hot/gemini-4-neon.md) | AI 热点 |
+| [2026 年 Gemini 4 Live 国内怎么用：翻译 App 免费同传，Meet 同传要 AI Pro](articles/hot/gemini-4-live.md) | AI 热点 |
+| [2026《核潜密令》Trinity 追剧攻略：8 集一次放全，4K 和车位怎么配](articles/streaming/trinity-nuclear-sub-thriller.md) | 流媒体 |
+| [2026《大楼里只有谋杀》第六季怎么追：十集排播表与 Disney+ 4K 车位账](articles/streaming/only-murders-london-season-6.md) | 流媒体 |
+| [2026《傲慢与偏见》Netflix 追剧攻略：6 集一次放全，4K 与车位怎么配](articles/streaming/pride-and-prejudice-2026.md) | 流媒体 |
+| [2026《天赋》Gift 追剧攻略：12 集跨 6 周，Netflix 同日 4K 怎么看](articles/streaming/gift-2026.md) | 流媒体 |
 
 ## 🔄 更新频率
 
