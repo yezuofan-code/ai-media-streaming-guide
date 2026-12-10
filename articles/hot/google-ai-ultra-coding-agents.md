@@ -3,7 +3,7 @@
 > 📍 本文首发于 **[AI与流媒体会员指南](https://ai.fanqiangdao.com/hot/google-ai-ultra-coding-agents/)**，持续更新以原站为准。
 
 
-12 月 9 日美西晚间、北京 12 月 10 日清早，Google 开了一个 30 天的试点：让 Google AI Ultra 订阅者，把自己的订阅额度直接接进 7 个第三方编程工具里跑 Gemini 4。Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi，都在名单上，试点做到 2027 年 1 月 9 日。
+12 月 9 日美西下午、北京 12 月 10 日清早，Google 开了一个 30 天的试点：让 Google AI Ultra 订阅者，把自己的订阅额度直接接进 7 个第三方编程工具里跑 Gemini 4。Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi，都在名单上，试点做到 2027 年 1 月 9 日。
 
 这是 Ultra 头一回能在 Antigravity 之外用。往好了说，是给你多一个入口；往坏了说，是这扇门只对一小撮人开。
 
@@ -52,7 +52,7 @@
 
 排第二的是地区。这个试点的判定要同时满足两张表——Google AI Ultra 支持的地方，和 Gemini API 支持的地方。官方把第二张表指到了 AI Studio 的可用地区页，那份名单列了 232 个国家和地区，台湾、日本、韩国、新加坡、美国、英国都在，中国大陆、香港、澳门都不在。所以这不是「挂个节点就行」的事：节点决定你能不能连上，账号本身还得落在支持地区，两个条件缺一个，界面里就没有那个入口。
 
-我一般建议先查账号再看线路，就是这个顺序。账号不合格，换十条线也是白搭；账号对了，再挑一条能稳定落在支持地区的线，才有意义。
+我的建议是先查账号再看线路，顺序别反。账号不合格，换十条线也是白搭；账号对了，再挑一条能稳定落在支持地区的线，才有意义。
 
 ## Ultra 这 99.99 美元，值不值
 
@@ -68,9 +68,9 @@
 
 价格以官网实时标价为准。
 
-同样是每月 100 美元上下这一档，三家的牌面不一样。Google AI Ultra 5x 是 99.99 美元、每月 40 美元云端 credits，外加这个第三方编程试点；ChatGPT Pro 从 100 美元起、分到 200 和 500 三档；Claude Max 是 100 与 200 两档、只按月。所以「Ultra 99.99 跟 ChatGPT Pro 100、Claude Max 100 怎么选」，比的不该只是能不能写代码——三家的起步 coding 档都咬在 100 美元附近，Gemini 这一侧多给的是 Antigravity 的最高周额度、YouTube Premium 家庭版、20TB 存储，还有这次把订阅借给第三方工具的通道。
+同样是每月 100 美元上下这一档，三家的牌面不一样。Google AI Ultra 5x 是 99.99 美元、每月 40 美元云端 credits，外加这个第三方编程试点；ChatGPT Pro 从 100 美元起、分到 200 和 500 三档；Claude Max 是 100 与 200 两档、只按月。所以「Ultra 99.99 跟 ChatGPT Pro 100、Claude Max 100 怎么选」，比的不该只是能不能写代码——三家的起步 coding 档都咬在 100 美元附近，Gemini 这一侧多给的是 Antigravity 比 Pro 高一档的周额度、YouTube Premium 家庭版、20TB 存储，还有这次把订阅借给第三方工具的通道。
 
-但我要泼一盆冷水。如果你的唯一目的，是「在一个顺手的终端工具里用 Gemini 4 写代码」，为它去开 99.99 美元的 Ultra 并不划算。官方明说额度用光可以接自己的 Gemini API key 继续，而 API 是按量付费的——写多少算多少。Ultra 的价值在 Antigravity 那套最高的周额度、在 YouTube 家庭版和存储这些捆绑，不在「能不能用 Gemini 4」本身。我的判断是：把「订阅的省心」和「按量的灵活」分清楚，才不会被一个 30 天的试点牵着升级。
+但我要泼一盆冷水。如果你的唯一目的，是「在一个顺手的终端工具里用 Gemini 4 写代码」，为它去开 99.99 美元的 Ultra 并不划算。官方明说额度用光可以接自己的 Gemini API key 继续，而 API 是按量付费的——写多少算多少。Ultra 的价值在 Antigravity 那两档高于 Pro 的周额度、在 YouTube 家庭版和存储这些捆绑，不在「能不能用 Gemini 4」本身。我的判断是：把「订阅的省心」和「按量的灵活」分清楚，才不会被一个 30 天的试点牵着升级。
 
 ## 第一步：网络这关，Ultra 和 API 都挑地区
 
@@ -94,7 +94,7 @@ Gemini 的支持地区里，中国大陆只能走 Workspace，个人号进不去
 
 第二条，代充或车位——这里得给你一个诚实的坏消息。银河录像局的 Gemini 相关 SKU 里，能接 AI 的是 GeminiPro 代充 49 元/月，可它周期栏写的是「镜像月付」，对应的是 Pro 档的镜像，不是 Ultra；银河没有 Ultra 车位。飞行派那边没有 Gemini 订阅车位，它的 Google One 29.99 元是 12 个月的 100G 存储，不是 AI 档，买了也换不来这个试点。所以想用这个试点、又不想官网自付，眼下没有合规又便宜的车位可搭。与其花 49 元买个用不上的 Pro 镜像，不如把这笔钱省下来，走第三条。
 
-[银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60) 银河这几档价格来自官网实抓，以平台实时标价为准，结算时填优惠码 haiwan，折扣随产品不同。
+[银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60) 银河的价目来自官网实抓，以平台实时标价为准；它这边跟这篇沾边的还有 ChatGPT Plus 代充 189 元、Claude Code API 19.5 元起的额度包，想给别的工具续档可以顺手看一眼。结算时填优惠码 haiwan，折扣随产品不同。
 
 第三条，Gemini API key。这是官方在试点说明里自己给的备用正门：对其他档位、对工作或商用代码，官方直接写「connect a paid Gemini API key」。按量付费，写多少算多少，不受 Ultra 名额限制。银河有个 Gemini API 19.5 元的额度包，对应 20 美元额度，条款写明是第三方中转站兑换码、仅支持 CLI 调用——它能不能直接填进 OpenCode 的 API key 栏，要自己确认；最稳的标准路径，是去 AI Studio 开官方 key。
 
@@ -126,7 +126,7 @@ Gemini 的支持地区里，中国大陆只能走 Workspace，个人号进不去
 
 ### 额度用完了怎么办？
 
-官方给的后路是接自己的 Gemini API key 继续跑，同时把 Ultra 每月附带的 API credits 领出来用。订阅页把每月 credits 标成 AI Pro 10 美元、Ultra 5x 40 美元、Ultra 20x 100 美元，去 AI Studio 领取，具体以领取页为准。
+官方给的后路是接自己的 Gemini API key 继续跑，同时把 Ultra 每月附带的 API credits 领出来用。Gemini API 文档里那张套餐表把每月 credits 标成 AI Pro 10 美元、Ultra 5x 40 美元、Ultra 20x 100 美元，去 AI Studio 领取，具体以领取页为准。
 
 ### 我不想开 Ultra，只想在 OpenCode 里用 Gemini 4？
 
@@ -134,13 +134,13 @@ Gemini 的支持地区里，中国大陆只能走 Workspace，个人号进不去
 
 ### Ultra 和 ChatGPT Pro、Claude Max 怎么选？
 
-三家的起步 coding 档都在每月 100 美元上下：Ultra 5x 99.99 美元、ChatGPT Pro 从 100 起分三档、Claude Max 分 100 和 200 两档。我的判断是，看你主用哪个生态——日常已经在 Antigravity 里写代码，Ultra 的最高周额度和这次第三方试点是实打实的加成；工具链绑死在 Claude 或 OpenAI 那边，就按那边的档走，别为了一个 30 天试点换掉整个生态。
+三家的起步 coding 档都在每月 100 美元上下：Ultra 5x 99.99 美元、ChatGPT Pro 从 100 起分三档、Claude Max 分 100 和 200 两档。我的判断是，看你主用哪个生态——日常已经在 Antigravity 里写代码，Ultra 那两档比 Pro 更高的周额度和这次第三方试点是实打实的加成；工具链绑死在 Claude 或 OpenAI 那边，就按那边的档走，别为了一个 30 天试点换掉整个生态。
 
 ## 收尾：门开着，不代表你能进
 
 试点给的是一个入口，不是一张通行证。入口里能跑什么、你够不够格进，是两件事。Ultra 用户这次多了一个在顺手的终端工具里用 Gemini 4 的选择，代价是这扇门对 Pro、Plus 和一大片地区都关着。
 
-我建议的顺序是：先确认账号是个人 Ultra、且落在支持地区；再判断你缺的是「订阅的省心」还是「按量的灵活」——想天天跑 agent、又嫌按量心疼，Ultra 那套最高的周额度才配得上这 99.99 美元；只想偶尔试试 Gemini 4 的代码手感，一个 API key 就够，别为 30 天试点签一份一年。最后才去解决线路和支付。
+我建议的顺序是：先确认账号是个人 Ultra、且落在支持地区；再判断你缺的是「订阅的省心」还是「按量的灵活」——想天天跑 agent、又嫌按量心疼，Ultra 那两档比 Pro 更高的周额度才配得上这 99.99 美元；只想偶尔试试 Gemini 4 的代码手感，一个 API key 就够，别为 30 天试点签一份一年。最后才去解决线路和支付。
 
 站内可以接着看：[Gemini 4 Neon](https://ai.fanqiangdao.com/hot/gemini-4-neon/) 讲的是同一套「名单决定能不能用」的模型选择权；[Gemini 4 Hydrogen](https://ai.fanqiangdao.com/hot/gemini-4-hydrogen/) 理清三档在模型上的分工；[GPT-6.2 Astra](https://ai.fanqiangdao.com/hot/gpt-6-2-astra/) 是另一家把旗舰锁在订阅档里的例子；[Claude Pro](https://ai.fanqiangdao.com/solutions/claude-pro/) 和 [ChatGPT Plus](https://ai.fanqiangdao.com/solutions/chatgpt-plus/) 从零讲这两家订阅怎么开；[Gemini 订阅教程](https://ai.fanqiangdao.com/solutions/gemini-advanced/) 是 Google 这一侧的完整开号与付款；[机场推荐聚合页](https://ai.fanqiangdao.com/proxy/) 按线路类型和预算排好了。
 
