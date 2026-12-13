@@ -20,7 +20,7 @@ Google 这一代把命名改了，Hydrogen 直接接的 3.8 Flash，但官方说
 - 官方口径里，「编造性表述」比 3.8 Flash 少了 5 倍以上，工具调用失败时会改路子而不是硬编。
 - 在 Antigravity 里还有一个叫 Orchestrator 的组合档：Carbon 负责规划和返工，Hydrogen 负责执行，同一个会话里自动来回切。官方在 Terminal-Bench 4.0 上报的是接近纯 Carbon 的成功率，同时省 24% 配额、快 19%。
 
-从 3.8 Flash 迁过来的人会撞上两个变化：模型 ID 换成 gemini-4-hydrogen，思考深度从原来的单一档变成四档可选（low、medium、high、xhigh）。官方文档里给了一份迁移清单，代码侧要改的就这两处，真正要重新调的是 prompt——同一句提示词在 high 和 xhigh 下的等待时间差得明显，批量任务里建议先按 medium 跑一轮，把必须深想的几步单独提到 xhigh。
+从 3.8 Flash 迁过来的人会撞上一个变化：模型 ID 换成 gemini-4-hydrogen，代码侧要改的就是这一处，真正要重新调的是 prompt——同一句提示词在 high 和 xhigh 下的等待时间差得明显，批量任务里建议先按 medium 跑一轮，把必须深想的几步单独提到 xhigh。
 
 我认为这个组合档才是这一代最有意思的部分。过去想省钱只能整条任务走小模型，一旦卡住就得人手动换；现在切换交给它自己判断，省下来的不是单价，是来回折腾的时间。
 
@@ -45,7 +45,7 @@ Google 这一代把命名改了，Hydrogen 直接接的 3.8 Flash，但官方说
 
 ## 12 月 1 日之前，该把哪一层换掉
 
-Google 这次把价目表摊得很平：Hydrogen 在整条 100 万上下文里都是同一个价，每百万输入 $1.50、输出 $7.50，缓存命中再打 95 折（以官网价页为准）。也就是说，长上下文不再按长度加价，这一条对长文档类工作流的成本影响比单价本身更大。
+Google 这次把价目表摊得很平：Hydrogen 在整条 100 万上下文里都是同一个价，每百万输入 $1.50、输出 $7.50，缓存命中的输入只按 5% 计价（$0.075，以官网价页为准）。也就是说，长上下文不再按长度加价，这一条对长文档类工作流的成本影响比单价本身更大。
 
 Carbon 那边是另一套写法：每百万输入 $2、输出 $10，但这是介绍价，官网价页写明 11 月 30 日截止，12 月 1 日起变成 $4 和 $20，缓存从 $0.10 涨到 $0.20（以官网价页为准）。Argon 同价同节奏。另外 Carbon 不在免费层里，每一个 token 都计费，思考 token 也算输出。
 
@@ -61,9 +61,9 @@ Carbon 那边是另一套写法：每百万输入 $2、输出 $10，但这是介
 
 ## 第一步：账号和网络，这道关比订阅难
 
-Gemini 的地区口径跟 ChatGPT 那套不一样，但同样硬。三条经验值得先记住。
+Gemini 的地区口径跟 ChatGPT 那套不一样，但同样硬。三条硬规则值得先记住。
 
-香港、澳门不在服务范围内，节点挂过去打开 Gemini 会直接提示地区不可用，这不是风控误判，是名单问题，没有变通空间。账号的订阅资格跟 Google Play 的国家绑定，注册时选了哪个区、历史支付在哪个区，决定你能在哪个区下单，改区有 12 个月冷却期，比换号贵。支付那一刻风控最紧，节点在你的订阅周期内漂到另一个国家，支付页报错、订阅被暂停都出现过。
+官方支持页把香港、澳门列在可用地区里，中国大陆那一行写的是「Mainland China (Workspace only)」——个人号在大陆不在服务范围，港澳节点打开 Gemini 是正常的，真正卡人的是账号的 Play 区：订阅资格跟 Play 国家绑定，注册时选了哪个区、历史支付在哪个区，决定你能在哪个区下单，改区有 12 个月冷却期，比换号贵。支付那一刻风控最紧，节点在你的订阅周期内漂到另一个国家，轻则支付页报错，重则被要求重新验证、订阅暂停。
 
 所以节点只按三个词挑：原生、固定、干净。原生指 IP 注册地就是使用地，不是别处的段广播过来；固定指锁一两个节点别天天漂；干净指这条出口没有滥用历史，这一项自己验不了，只能靠线路质量兜底。机房 IP 段是最容易被判定异常的那一类，这类服务对 IP 挑剔程度不低。
 
@@ -86,13 +86,13 @@ Gemini 的地区口径跟 ChatGPT 那套不一样，但同样硬。三条经验�
 | 官方 AI Plus | 按月订阅，价格与可用国家以官方定价页为准 | Gemini 应用里手动选 Hydrogen，额度约 2 倍 | 只在 App 里用、不上 Antigravity 的人 |
 | 官方 AI Pro | 按月订阅，以官方定价页为准 | 4 倍额度 + Argon + Antigravity 里的 Hydrogen 与 Argon 版 Orchestrator + Sheets 入口 | 要跑 Antigravity 的开发者 |
 | 官方 Ultra | 最贵一档，以官方定价页为准 | 加上 Carbon 与 Carbon 版 Orchestrator | 长期跑高难度 agent 的团队 |
-| 银河录像局 | Gemini Advanced ¥44.1/月（券后，月付） | 代充交付的订阅，翻车包赔、独立子账户、支持同户验证 | 不想碰 Google Play 支付的人 |
+| 银河录像局 | GeminiPro 代充 ¥49/月（镜像月付） | 镜像月付交付的订阅，下单前问清是独立子账户还是共享号 | 不想碰 Google Play 支付的人 |
 | 银河录像局 | Gemini API ¥19.5（20 美元额度档） | 按额度调 API，不包月 | 写脚本、跑批处理的人 |
 | 飞行派 | 无 Gemini 车位 | AI 线是 ChatGPT 拼车 ¥49.99/月、Claude ¥169/月 | 同时要配 ChatGPT 或 Claude 的人 |
 
 这里有个必须说清的硬事实：飞行派**没有 Gemini 车位**，它家的 AI 线是 ChatGPT 和 Claude，Gemini 这条想走代充只有银河录像局。反过来，银河录像局也没有 Claude Pro 订阅车位，跟 Claude 沾边的只有 Claude Code 的 API 额度包。两边各有各的货，不要拿一家的价目去套另一家。
 
-[银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60)银河录像局那条「Gemini Advanced」档位，官网商品名写的是 GeminiPro，按 AI Pro 这一档理解基本不会错。¥44.1/月是券后月付价，结算时填优惠码 haiwan，最终折扣随产品不同，以结算页实示为准。独立子账户这一项在这种场景里挺值钱：你拿到的是自己的登录入口，不是几个人传一串账号密码，IP 与登录轨迹混在一起的概率低很多。
+[银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60)银河录像局那条「Gemini Advanced」档位，官网商品名写的是 GeminiPro，按 AI Pro 这一档理解基本不会错。¥49/月是当前挂牌价、镜像月付，结算时填优惠码 haiwan，最终折扣随产品不同，以结算页实示为准。下单前值得多问一句：交付的到底是不是独立子账户。拿到自己的登录入口，比几个人传一串账号密码强，IP 与登录轨迹混在一起的概率也低很多。
 
 [飞行派官方入口](https://haiwanlink.com/62)飞行派这边更适合「顺手配齐」的人。它没有 Gemini，但 ChatGPT 拼车 ¥49.99/月、Claude 合租 ¥169/月都是明码标价，一次下单把几个模型的预算放一个购物车，售后也只找一家。
 
@@ -106,7 +106,7 @@ Gemini 的地区口径跟 ChatGPT 那套不一样，但同样硬。三条经验�
 - **别拿旧名当新档买。** 货架上写「Gemini Advanced」的是旧称，实际对应 AI Pro 那一档；AI Plus 更便宜但没有 Argon 和 Antigravity。
 - **Ultra 别冲动。** 除非你天天跑长链路 agent，多出来的 Carbon 与配额吃不满，就是纯加钱。
 - **节点别跨区漂。** 付款用哪个区，日常就固定在哪个区，订阅中途频繁换国家登录是被要求重新验证的常见诱因。
-- **香港、澳门节点直接排除。** 不在服务名单里，不是风控，是硬封锁，试也没用。
+- **大陆个人号不是节点能解决的问题。** 官方名单里港澳都在，大陆只写 Workspace only；节点管的是连通，账号的 Play 区才决定你能不能下单。
 - **API 额度包不是订阅。** 它买的是调用额度，不给你 App 里的会员权益，也不进 Antigravity。
 
 ## FAQ
@@ -117,7 +117,7 @@ Gemini 的地区口径跟 ChatGPT 那套不一样，但同样硬。三条经验�
 
 ### 国内想用上 Gemini 4 Hydrogen，最快的方式是什么？
 
-两条路。想省事就走代充订阅，银河录像局的 Gemini Advanced ¥44.1/月，拿到 App 里手动选模型的权限；想按量就走 API，先吃官方免费层的额度把流程跑通，不够再充额度包。两条路都要先解决网络：原生、固定、干净的出口，香港澳门节点直接排除。
+两条路。想省事就走代充订阅，银河录像局的 GeminiPro 代充 ¥49/月（镜像月付），拿到 App 里手动选模型的权限；想按量就走 API，先吃官方免费层的额度把流程跑通，不够再充额度包。两条路都要先解决网络：原生、固定、干净的出口，节点落在支持地区里就行。
 
 ### AI Plus、AI Pro、Ultra，手动选 Hydrogen 要哪一档？
 
@@ -137,10 +137,10 @@ AI Plus 起就能在 Gemini 应用里手动选 Hydrogen。要用 Antigravity，�
 
 ## 收尾：两步闭环，按顺序走
 
-先定档位，再配网络，最后才付钱。只在 App 里用、要手动选 Hydrogen 的，AI Plus 就够；要进 Antigravity 跑 agent 的，直接 AI Pro；要把执行层批量换成 Hydrogen 的，先走 API 免费层验证，通了再充额度。这是我一贯的顺序，因为网络和账号的问题在前两步暴露，比付完钱再排查省事得多。
+先定档位，再配网络，最后才付钱。只在 App 里用、要手动选 Hydrogen 的，AI Plus 就够；要进 Antigravity 跑 agent 的，直接 AI Pro；要把执行层批量换成 Hydrogen 的，先走 API 免费层验证，通了再充额度。我一般按这个顺序走，因为网络和账号的问题在前两步暴露，比付完钱再排查省事得多。
 
-网络这侧，年付锁价看[一枝红杏](https://haiwanlink.com/16?site=12hao)，要专线看 [SS-ID](https://haiwanlink.com/19?site=12hao)，小额验证看[瑶瑶领先](https://haiwanlink.com/18?site=12hao)，要全专线又常开会的看[扬帆云](https://haiwanlink.com/59?site=12hao)，四家都带 12hao 归因入口，先月付再年付是我的老规矩。会员这侧，[银河录像局](https://haiwanlink.com/60)的 Gemini 档 ¥44.1/月，优惠码 haiwan，其他品类以平台实时标价为准；[飞行派](https://haiwanlink.com/62)没有 Gemini，要配 ChatGPT 或 Claude 再从它走。
+网络这侧，年付锁价看[一枝红杏](https://haiwanlink.com/16?site=12hao)，要专线看 [SS-ID](https://haiwanlink.com/19?site=12hao)，小额验证看[瑶瑶领先](https://haiwanlink.com/18?site=12hao)，要全专线又常开会的看[扬帆云](https://haiwanlink.com/59?site=12hao)，四家都带 12hao 归因入口，我的建议是先月付跑一轮再上年付。会员这侧，[银河录像局](https://haiwanlink.com/60)的 Gemini 档 ¥49/月，优惠码 haiwan，其他品类以平台实时标价为准；[飞行派](https://haiwanlink.com/62)没有 Gemini，要配 ChatGPT 或 Claude 再从它走。
 
-站内还有几篇可以接着看：[Gemini Advanced 开通教程](https://ai.fanqiangdao.com/solutions/gemini-advanced/)讲的是 Google One 那条老订阅线的支付细节，[Gemini Omni 1.2 Flash](https://ai.fanqiangdao.com/hot/gemini-omni-1-2-flash/) 是上一代多模态模型的用法，[ChatGPT Plus 国内订阅](https://ai.fanqiangdao.com/solutions/chatgpt-plus/)和 [Claude Pro 指南](https://ai.fanqiangdao.com/solutions/claude-pro/)适合做横向比较，[机场推荐聚合页](https://ai.fanqiangdao.com/proxy/)按线路类型和预算排好了。
+站内还有几篇可以接着看：[Gemini Advanced 开通教程](https://ai.fanqiangdao.com/solutions/gemini-advanced/)讲的是 AI Pro 那一档的支付细节，[Gemini Omni 1.2 Flash](https://ai.fanqiangdao.com/hot/gemini-omni-1-2-flash/) 是上一代多模态模型的用法，[ChatGPT Plus 国内订阅](https://ai.fanqiangdao.com/solutions/chatgpt-plus/)和 [Claude Pro 指南](https://ai.fanqiangdao.com/solutions/claude-pro/)适合做横向比较，[机场推荐聚合页](https://ai.fanqiangdao.com/proxy/)按线路类型和预算排好了。
 
-我的判断是：这一代真正的变化不在榜单分数，而在价格结构——旗舰继续涨价，执行层保持平价，中间那条缝就是大多数人的省钱空间。趁 12 月 1 日之前把流水线拆开，比涨价之后再改要省一轮返工。
+我的判断是：这一代真正的变化不在榜单分数，而在价格结构——旗舰继续涨价，执行层保持平价，中间那条缝就是大多数人的省钱空间。趁手里的订阅还没换档，把流水线拆开，比下次涨价之后再改省一轮返工。
