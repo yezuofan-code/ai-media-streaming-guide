@@ -51,6 +51,13 @@
 | [2026 年 Google AI Ultra 接进 7 个第三方编程工具：只认个人 Ultra，AI Pro 和 Plus 都用不上](articles/hot/google-ai-ultra-coding-agents.md) | AI 热点 |
 | [2026 Claude Duet 国内怎么开：Pro 就含，卡住你的是账单国家](articles/hot/claude-duet.md) | AI 热点 |
 | [2026 GPT-6.3 Astra 国内怎么用上：3 倍翻的是模型可用量，不是账号总额度](articles/hot/gpt-6-3-astra.md) | AI 热点 |
+| [2026《新聊斋》12 月 16 日怎么追：40 集日更排播表与 Disney+ 4K 车位账](articles/streaming/xin-liao-zhai-2026.md) | 流媒体 |
+| [2026《文武》怎么追完 28 集：跨年 14 周排播表与 Netflix 4K 车位账](articles/streaming/munmu-2026.md) | 流媒体 |
+| [2026 ChatGPT Skydive 国内怎么用上：Plus 没入口，Pro 三档每周 5/10/25 小时算清再开](articles/hot/chatgpt-skydive.md) | AI 热点 |
+| [2026 年 Lyria 4 国内怎么用：Flow Music 免费档就能起手，Gemini 应用只给 99.99 美元的 Ultra](articles/hot/lyria-4.md) | AI 热点 |
+| [2026 年 Gemini Live 1 国内怎么用：应用里免费升级，Duplex 1 只在 API 按分钟计费](articles/hot/gemini-live-1-duplex-1.md) | AI 热点 |
+| [2026《悠长假期》Disney+ 上架怎么补：7 部 12 季富士日剧同日上线，车位与流量账](articles/streaming/long-vacation-2026.md) | 流媒体 |
+| [2026 年 ChatGPT 语音能看摄像头了：GPT-Live-1.2 上线，免费号只能纯听](articles/hot/gpt-live-1-2.md) | AI 热点 |
 
 ## 🔄 更新频率
 
