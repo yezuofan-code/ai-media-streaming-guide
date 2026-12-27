@@ -58,6 +58,13 @@
 | [2026 年 Gemini Live 1 国内怎么用：应用里免费升级，Duplex 1 只在 API 按分钟计费](articles/hot/gemini-live-1-duplex-1.md) | AI 热点 |
 | [2026《悠长假期》Disney+ 上架怎么补：7 部 12 季富士日剧同日上线，车位与流量账](articles/streaming/long-vacation-2026.md) | 流媒体 |
 | [2026 年 ChatGPT 语音能看摄像头了：GPT-Live-1.2 上线，免费号只能纯听](articles/hot/gpt-live-1-2.md) | AI 热点 |
+| [2026 Claude Opus 5.6 国内怎么开：2 倍额度只认老账号](articles/hot/claude-opus-5-6.md) | AI 热点 |
+| [2026 Google AI Pro 黑五年付被自动退款：清退红线在哪、国内三条路怎么止损](articles/hot/google-ai-pro-refund.md) | AI 热点 |
+| [2026《宝珠》收官后怎么补：26 集日更排播表、流量账与 Disney+ 车位月付](articles/streaming/baozhu-2026.md) | 流媒体 |
+| [2026《艾米丽在巴黎》第六季最终季：Netflix 12 月 24 日一次放全 10 集，一张月付追完](articles/streaming/emily-in-paris-season-6.md) | 流媒体 |
+| [2026《急诊室的奇迹》：Netflix 8 集一次放完，补完 6 小时 24 分要多少流量、车位买哪张](articles/streaming/miracles-of-the-er-2026.md) | 流媒体 |
+| [2026 定档《魅惑》Disney+ 追剧攻略：9 集分三批放到 1 月 20 日，三周窗口车位与流量怎么算](articles/streaming/portraits-of-delusion.md) | 流媒体 |
+| [2026《茜茜皇后》第三季：Netflix 最终季 6 集一次放完，三季 18 集补完要多少流量、车位买哪张](articles/streaming/the-empress-season-3.md) | 流媒体 |
 
 ## 🔄 更新频率
 
