@@ -19,11 +19,11 @@ Anthropic 这边，12 月 21 日 Claude Opus 5.6 与 Sonnet 5.6 同价升级，�
 | --- | --- | --- |
 | 在终端里写代码、跑 agent | Claude Pro（含 Claude Code）或 ChatGPT Plus（含 Codex） | 两边都包在 20 美元里，额度窗口不同 |
 | 写长文、读合同与论文、做前端和 3D | Claude Pro | Opus 5.6 的强项在视觉、空间与密集文档 |
-| 语音对话、开摄像头、出图、生成音效 | ChatGPT Plus | Live 1.2 的视频与屏幕共享只给 Plus 和 Pro |
+| 语音对话、开摄像头、出图、生成音效 | ChatGPT Plus | 实时视频与屏幕共享在 Plus 和 Pro 有，免费与 Go 只有纯语音 |
 | 想让它替我操作电脑 | ChatGPT 要上 Pro（Skydive）；Claude 侧 Duet 在 Pro 就含 | Skydive 在 Plus 上点不到 |
 | 预算五十元以内先试水 | 银河 GPT Plus 或飞行派拼车 | Claude 这侧没有这个价位的车位 |
 
-表里最后一行是国内读者最常卡住的地方：银河和飞行派这两家确实没有五十元以内的 Claude 车位。前四行里，我认为最容易被忽略的是「操作电脑」那一行——不少人为了这个功能去开了 ChatGPT Plus，结果发现 Skydive 要 Pro，这 20 美元花得有点冤。
+表里最后一行是国内读者最常卡住的地方：银河和飞行派这两家确实没有五十元以内的 Claude 车位。前四行里，我认为最容易被忽略的是「操作电脑」那一行——冲着这个功能去开 ChatGPT Plus 的话，会发现 Skydive 要 Pro，这 20 美元花得有点冤。
 
 ## 官方价目：两家都是四档，20 美元这一档差在哪
 
@@ -38,13 +38,13 @@ ChatGPT 这边，免费档之后是 Go，再往上 Plus 20 美元一个月——
 - Claude 的 Pro 已经包含 Claude Code、Claude Duet 和 3D Builds（beta），免费档三样都没有。
 - Duet 那一行的脚注写着「availability depends on your billing country」，能不能用看账单国家，不是有订阅就行。
 - Fable 在 Pro 上是走 usage credits 的，进了 Max 和 Ultra 才算进套餐额度，上限是周限额的一半。
-- ChatGPT Pro 三档的区别在每周用量和 Ultrafast：Pro 200 只给 GPT-6.2 Sol Work 开极速，Pro 500 再多给三个模型；GPT-6.3 Astra 这一代只有 Fast，没有 Ultrafast。
+- ChatGPT Pro 三档的区别在每周用量和 Ultrafast：能查到的 6.2 代分法是 Pro 200 只给 GPT-6.2 Sol 开极速，Pro 500 才 Astra 与 Sol 两个模型都给；6.3 这一代价页只写「on eligible tiers」，哪档给没写清，想用极速先按最高档预期。
 
 价格会调，档位名称也会换，下单前以官网实时标价为准，别拿旧截图做决定。
 
 ## 12 月这一个月，两边各改了什么
 
-**OpenAI 侧。** 12 月 11 日 GPT-6.3 Astra 分批开放，Plus、Pro、Business、Edu、Enterprise 在名单里，免费号和 Go 点不到；可用量翻 3 倍指的是同名模型，不是账户总额度翻三倍。12 月 14 日 Chat 与 Work 合并成一个对话，ChatGPT 和 Codex 共用一份额度，这一点在[共享额度那篇](https://ai.fanqiangdao.com/hot/chatgpt-shared-quota/)里拆过。12 月 18 日的 GPT-Live-1.2 让 Plus 和 Pro 能在 iOS、Android 上共享摄像头和屏幕，免费与 Go 只有纯语音。12 月 23 日上线的声音生成把音效、环境声、器乐甚至人声都用文本生成，所有付费档可用，但 ChatGPT 里要开更高推理，API 不支持。12 月 15 日还有一件小事：Plus 的 dot 可以领一个邮箱，替自己收任务、回信。12 月 17 日，Apple Watch 上的 ChatGPT 应用向 Plus、Pro、Business 开放。
+**OpenAI 侧。** 12 月 11 日 GPT-6.3 Astra 分批开放，Plus、Pro、Business、Edu、Enterprise 在名单里，免费号和 Go 点不到；可用量翻 3 倍指的是同名模型，不是账户总额度翻三倍。12 月 14 日 Chat 与 Work 合并成一个对话，ChatGPT 和 Codex 共用一份额度，这一点在[共享额度那篇](https://ai.fanqiangdao.com/hot/chatgpt-shared-quota/)里拆过。12 月 18 日的 GPT-Live-1.2 让 Plus 和 Pro 能在 iOS、Android 上共享摄像头和屏幕（发布稿也把 Business、Enterprise 列进名单，帮助页那条只写 Plus 和 Pro，企业号两处口径打架），免费与 Go 只有纯语音。12 月 23 日上线的声音生成把音效、环境声、器乐甚至人声都用文本生成，所有付费档可用，但 ChatGPT 里要开更高推理，API 不支持。12 月 15 日还有一件小事：Plus 的 dot 可以领一个邮箱，替自己收任务、回信。12 月 17 日，Apple Watch 上的 ChatGPT 应用向 Plus、Pro、Business 开放。
 
 **Anthropic 侧。** 12 月 21 日 Opus 5.6 与 Sonnet 5.6 发布，API 价 Opus 5.6 每百万输入 4 美元、输出 20 美元，和上一代持平；Claude 应用里两款模型对全部付费档开放，免费号默认 Sonnet 5.6，Opus 5.6 只有付费档能选。同日开 beta 的 3D Builds 给 Pro、Max、Ultra，用对话改模型、标注重建、跑应力模拟，每次设计比普通对话吃更多额度。
 
@@ -58,11 +58,11 @@ ChatGPT 这边，免费档之后是 Go，再往上 Plus 20 美元一个月——
 
 | 基准 | Claude Opus 5.6 | Claude Sonnet 5.6 | GPT-6.3 Astra |
 | --- | --- | --- | --- |
-| AA 智能指数 | 65 | 59 | 64.0 |
+| AA 智能指数 v5.1 | 65 | 59 | 61 |
 | Terminal-Bench 4.1 | 73.0% | 67.9% | 67.3% |
 | FrontierCode 2.0 Main | 57.6% | 52.1% | 44.1% |
 
-表里两个数字要并排读：代码类的 FrontierCode，Anthropic 自己报 57.6%，比 OpenAI 报的 44.1% 高出一截；Terminal-Bench 是 73.0% 对 67.3%，差 5.7 个百分点。反过来，GPT-6.3 Astra 的发布稿里摆了单任务成本：同一项 Terminal-Bench，Astra 报 4.40 美元，Fable 5.2 要 49.98 美元，低一个量级。我的看法是，这种分差落到日常任务上，还不如「哪个工具链你更顺」影响大。
+表里两个数字要并排读：代码类的 FrontierCode，Anthropic 发布稿的对比表里 Opus 5.6 是 57.6%，GPT-6.3 Astra 是 44.1%；Terminal-Bench 是 73.0% 对 67.3%，差 5.7 个百分点。AA 那一行取的是 Anthropic 稿里的 v5.1 口径，OpenAI 自己稿里报的是 v5.0.2 的 64.0，版本不同，别拿 64.0 和 65 直接相减。反过来，GPT-6.3 Astra 的发布稿里摆了单任务成本：同一项 Terminal-Bench，Astra 报 4.40 美元，Fable 5.2 要 49.98 美元，低一个量级。我的看法是，这种分差落到日常任务上，还不如「哪个工具链你更顺」影响大。
 
 上下文这一列差得更明显。ChatGPT 价页把 Plus 的推理上下文写成 256K 总量、Pro 400K；Claude 价页四档统一写「up to 1M, varies by model」，具体能用多少看模型。要喂长合同、整本手册的人，这 1M 是 Claude 侧最实在的卖点。
 
@@ -79,6 +79,8 @@ Anthropic 在 11 月 12 日生效的《Supported Regions Policy》里写得很�
 ChatGPT 这边，香港节点同样是红线，香港不在 OpenAI 的支持地区里，挂着香港 IP 登录多半直接看到地区限制提示。能用的是美国、日本这类支持地区。
 
 IP 质量这关两家都挑。被大量账号共用过的机房出口，哪怕标着美国，也可能被风控盯上：轻则反复弹验证，重则要求重新认证。挑线的关键词还是三个——原生、固定、干净。落地点固定在一两个国家，别今天美国明天德国，账号的活动地理范围越稳越好。
+
+**名单上没有的就是没有，节点只改出口 IP。** Anthropic 那条更直白：判的是人实际在哪，人在大陆换哪国节点都还是不符合资格那一类（政策本身我在[Claude 支持地区新规](https://ai.fanqiangdao.com/hot/claude-supported-regions-policy/)里拆过）。节点能解决的是登录和风控这一层——不弹地区限制、IP 干净少触发验证，下面讲的选线是把这一层做好，别把它当成合规通行证。
 
 节点这块我一般按用途分四家看：
 
@@ -104,7 +106,7 @@ IP 质量这关两家都挑。被大量账号共用过的机房出口，哪怕�
 | 飞行派 | ChatGPT 拼车 | 49.99 元/月 | 4 人共享，聊天记录互见，不包 Codex |
 | 飞行派 | Claude 订阅 | 169 元/月 | 使用自己账号，PRO 订阅，正规续费无质保；页面写「封号严重」 |
 
-先把一条硬事实钉住：**银河录像局没有 Claude Pro 订阅车位**，和 Claude 沾边的只有 Claude Code API 额度包，19.5 元换 20 美元额度，那是 APINEBULA 中转站的兑换码、按量计费，不是订阅，Claude 网页版用不上。国内卖 Claude 订阅的就飞行派一家，169 元一个月。[飞行派官方入口](https://haiwanlink.com/62)
+先把一条硬事实钉住：**银河录像局没有 Claude Pro 订阅车位**。和 Claude 沾边的是两样东西：一是 Claude Code API 额度包，19.5 元换 20 美元额度，那是 APINEBULA 中转站的兑换码、按量计费，不是订阅，Claude 网页版用不上；二是「Mac mini + Claude」主机套餐，2599 元起（Claude 5x，韩国独享主机，sku 写明「仅含订阅额度」；10x 档 3499 元；以平台实时标价为准），卖的是主机加订阅额度，也不是 20 美元这一档的车位。银河和飞行派这两家里，拿自己账号订 Claude 订阅的就飞行派一家，169 元一个月。[飞行派官方入口](https://haiwanlink.com/62)
 
 ChatGPT 这一侧的货相反，银河很全：29 元的共享号、189 元起的代充、899 元起的 Pro 三档，还有两种 Codex 的 API 货。[银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60)结算时优惠码 haiwan 能用就用，折扣随产品不同，以结算页为准。
 
@@ -112,7 +114,7 @@ ChatGPT 这一侧的货相反，银河很全：29 元的共享号、189 元起�
 
 Claude Pro 20 美元一个月，年付一次付 200 美元折 17 美元；ChatGPT Plus 20 美元一个月，价页上没有年付档。这条路权益最完整，门槛在支付：得有一张能过 Stripe 风控的卡，账单地址和节点落在支持地区，账号注册地与后续使用地保持一致。
 
-按汇率折，20 美元大约一百四十多元人民币。Claude 年付 200 美元一年，折约 121 元一个月；飞行派 169 元一个月、一年 2028 元（以平台实时标价为准）。年付比代充便宜一大截——手上有卡、又打算长期用的人，年付是这笔账里最省的一档。没有卡，或者不想为这张卡折腾，下面的代充更现实。
+按汇率折，20 美元大约一百四十多元人民币。Claude 年付 200 美元一年，折约 121 元一个月；飞行派 169 元一个月，按 12 个月算 2028 元（以平台实时标价为准）。年付比代充便宜一大截——手上有卡、又打算长期用的人，年付是这笔账里最省的一档。没有卡，或者不想为这张卡折腾，下面的代充更现实。
 
 ### 第 2 条路：代充到自己的号
 
@@ -142,7 +144,7 @@ ChatGPT 这侧有两家可选。飞行派的 ChatGPT 代充 59 元/月，也是�
 
 ## 避坑清单
 
-- **银河录像局没有 Claude Pro 订阅车位。** 19.5 元那个是 Claude Code API 的额度兑换码，不是订阅，网页版和 App 用不上。
+- **银河录像局没有 Claude Pro 订阅车位。** 19.5 元那个是 Claude Code API 的额度兑换码，不是订阅，网页版和 App 用不上；2599 元起那款 Mac mini + Claude 是主机套餐，也不是这一档。
 - **29 元的 GPT Plus 是共享账号，不是代充。** 商品页写明不保障回答次数、不支持 Codex，别把它当代充价来比。
 - **拼车不包 Codex，聊天记录互见。** 不想让人看到的内容别在拼车号里聊。
 - **Pro 三档代充页面写「充值后无售后」。** 899 元起的价格换来的是不质保，下单前想清楚。
@@ -166,7 +168,7 @@ ChatGPT 这侧有两家可选。飞行派的 ChatGPT 代充 59 元/月，也是�
 
 ### 国内怎么订 Claude Pro？
 
-三条路：官方直开（要能过风控的卡加支持地区账单地址）、飞行派代充 169 元/月（充到自己的号，无质保）、合租（银河录像局没有 Claude Pro 车位，这一侧基本无货可买）。银河只有 Claude Code API 的额度包。
+三条路：官方直开（要能过风控的卡加支持地区账单地址）、飞行派代充 169 元/月（充到自己的号，无质保）、合租（银河录像局没有 Claude Pro 车位，这一侧基本无货可买）。银河在 Claude 上只有 Claude Code API 的额度包，和 2599 元起的 Mac mini + Claude 主机套餐。
 
 ### 飞行派 ChatGPT 代充 59 元和银河 189 元差在哪？
 
