@@ -87,7 +87,7 @@ API 的权限这条最容易漏。文档开头一句：API access is limited to 
 
 [飞行派官方入口](https://haiwanlink.com/62)要买 Grok，这就是目前能落地的入口。它的商品页没有写这一档能不能吃到 Grok 5 的 Beta 邀请，也没有写对应现在哪一档订阅，这两点后面会再讲。
 
-银河录像局这边没有 Grok。当日快照里 25 个商品，AI 这一路是 GPT Plus 29 元、GPT 订阅代充 189 元、Pro 三档代充、Codex Api 包月 227 元、GeminiPro 代充 49 元、Claude Code API 19.5 元这些，找不到任何 Grok 商品。要比的是 ChatGPT、Claude、Gemini 那几家，才去 [银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60)；只想要 Grok，在银河里翻不出东西来。
+银河录像局这边没有 Grok。平台上现在挂的 25 个商品里，AI 这一路是 GPT Plus 29 元、GPT 订阅代充 189 元、Pro 三档代充、Codex Api 包月 227 元、GeminiPro 代充 49 元、Claude Code API 19.5 元这些，找不到任何 Grok 商品。要比的是 ChatGPT、Claude、Gemini 那几家，才去 [银河录像局官方入口（优惠码 haiwan）](https://haiwanlink.com/60)；只想要 Grok，在银河里翻不出东西来。
 
 SuperGrok 这个名字得先弄清是哪一年的叫法。订阅文档写，新自助客户现在买的是 The X Subscription 的五个档，现有的 Grok Build、SuperGrok、X Premium 套餐继续有效、切不切自己定；在旧 SuperGrok 套餐上点升级会被导到 accounts.x.ai/unify，不再展示独立的 SuperGrok 档位。飞行派 75 元那档的标签写的是 SuperGrok，也就是旧的套餐名，到底对应现在哪一档、能不能拿到 Beta 的邀请，商品页没写。我的建议是下单前把这两个问题问客服，留个书面答复再付款。
 
